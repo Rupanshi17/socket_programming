@@ -1,0 +1,6 @@
+
+Node 0: hello from node 0
+Node 2: hiii from node3
+Node 0: hii from 0 node
+Node 0: hello from node 0 to 1,2,3
+Node 0: hiii
